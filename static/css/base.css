@@ -1,0 +1,190 @@
+:root {
+    /* === Cyberpunk Dark Mode === */
+    --bg-color: #050a14;
+    --sidebar-bg: #0a0f1e;
+    --card-bg: rgba(15, 23, 42, 0.75);
+    --header-bg: rgba(5, 10, 20, 0.9);
+    
+    --primary-text: #e2e8f0;
+    --secondary-text: #64748b;
+    --highlight-text: #fff;
+    
+    --accent-cyan: #00f2ff;
+    --accent-purple: #bc13fe;
+    --accent-green: #00ff9d;
+    
+    --border-color: rgba(0, 242, 255, 0.15);
+    --input-bg: rgba(0, 0, 0, 0.3);
+    --shadow: 0 0 15px rgba(0, 242, 255, 0.05);
+    
+    --sidebar-width: 260px;
+    --header-height: 70px;
+    
+    /* Visual page filter for Dark Mode */
+    --map-filter: invert(100%) hue-rotate(180deg) contrast(90%);
+}
+
+/* === Clean Light Mode === */
+[data-theme="light"] {
+    --bg-color: #f8fafc;
+    --sidebar-bg: #ffffff;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --header-bg: rgba(255, 255, 255, 0.95);
+    
+    --primary-text: #334155;
+    --secondary-text: #64748b;
+    --highlight-text: #0f172a;
+    
+    --accent-cyan: #0369a1; 
+    --accent-purple: #6d28d9;
+    --accent-green: #059669;
+    
+    --border-color: #e2e8f0;
+    --input-bg: #f1f5f9;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+
+    --map-filter: none;
+}
+
+/* --- 增强背景动画 --- */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--primary-text);
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+    transition: background-color 0.3s, color 0.3s;
+    position: relative;
+}
+
+/* 网格背景 (仅在暗色模式显示) */
+body:not([data-theme="light"])::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 200%; height: 200%;
+    background-image: 
+        linear-gradient(rgba(0, 242, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 242, 255, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    transform: perspective(500px) rotateX(60deg);
+    animation: gridMove 20s linear infinite;
+    z-index: -1;
+    pointer-events: none;
+}
+
+@keyframes gridMove {
+    0% { transform: perspective(500px) rotateX(60deg) translateY(0); }
+    100% { transform: perspective(500px) rotateX(60deg) translateY(40px); }
+}
+
+/* 扫描线效果 (仅在暗色模式显示) */
+body:not([data-theme="light"])::after {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0; left: 0; bottom: 0; right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    z-index: 9999;
+    background-size: 100% 2px, 3px 100%;
+    pointer-events: none;
+}
+
+.sidebar {
+    width: var(--sidebar-width);
+    background-color: var(--sidebar-bg);
+    border-right: 1px solid var(--border-color);
+    display: flex; flex-direction: column; flex-shrink: 0; z-index: 100;
+    backdrop-filter: blur(5px);
+    box-shadow: 5px 0 15px rgba(0,0,0,0.2);
+}
+
+.logo-area { height: 120px; display: flex; align-items: center; justify-content: center; padding: 20px; border-bottom: 1px solid var(--border-color); }
+.logo-img { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 0 5px var(--accent-cyan)); }
+
+.nav-menu { flex: 1; padding: 20px 0; overflow-y: auto; }
+.nav-item {
+    display: flex; align-items: center; padding: 15px 25px;
+    color: var(--secondary-text); text-decoration: none;
+    transition: all 0.2s; font-family: 'Orbitron', sans-serif;
+    border-left: 3px solid transparent; font-size: 0.9rem;
+    position: relative; overflow: hidden;
+}
+.nav-item:hover, .nav-item.active {
+    background: linear-gradient(90deg, rgba(0, 242, 255, 0.1) 0%, transparent 100%);
+    color: var(--accent-cyan);
+    border-left-color: var(--accent-cyan);
+    text-shadow: 0 0 8px rgba(0, 242, 255, 0.4);
+}
+
+.copyright { padding: 20px; font-size: 0.7rem; color: var(--secondary-text); text-align: center; border-top: 1px solid var(--border-color); font-family: 'Roboto Mono'; }
+
+.main-content { flex: 1; display: flex; flex-direction: column; overflow: hidden; position: relative; z-index: 10; }
+.top-header {
+    height: var(--header-height); background: var(--header-bg); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color); display: flex; align-items: center; padding: 0 30px;
+    justify-content: space-between; transition: background 0.3s;
+}
+
+.page-title {
+    font-family: 'Orbitron', sans-serif; font-size: 1.4rem; font-weight: 700; color: var(--highlight-text);
+    text-transform: uppercase; letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(0, 242, 255, 0.3);
+}
+
+.header-controls { display: flex; align-items: center; gap: 15px; }
+.theme-toggle {
+    background: rgba(0,0,0,0.2); border: 1px solid var(--border-color); color: var(--accent-cyan);
+    padding: 8px; cursor: pointer; border-radius: 4px; display: flex; align-items: center; transition: all 0.2s;
+}
+.theme-toggle:hover { background: rgba(0, 242, 255, 0.1); box-shadow: 0 0 10px rgba(0, 242, 255, 0.2); }
+
+.user-info {
+    font-family: 'Roboto Mono', monospace; color: var(--accent-cyan); border: 1px solid var(--accent-cyan);
+    padding: 5px 15px; border-radius: 4px; font-size: 0.8rem; text-decoration: none;
+    display: flex; align-items: center; gap: 8px; background: rgba(0, 242, 255, 0.05);
+}
+
+.content-body { flex: 1; padding: 30px; overflow-y: auto; position: relative; }
+
+.card {
+    background: var(--card-bg); border: 1px solid var(--border-color);
+    border-radius: 12px; padding: 25px; margin-bottom: 25px;
+    box-shadow: var(--shadow); backdrop-filter: blur(10px);
+    transition: all 0.3s;
+}
+.card:hover { border-color: var(--accent-cyan); box-shadow: 0 0 20px rgba(0, 242, 255, 0.1); }
+
+h3 {
+    font-family: 'Orbitron', sans-serif; color: var(--highlight-text);
+    margin-top: 0; border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px; margin-bottom: 20px;
+    display: flex; align-items: center; gap: 10px;
+}
+h3::before { content: "►"; color: var(--accent-cyan); font-size: 0.8em; }
+
+.btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 10px 20px; background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+    color: white; border: none; border-radius: 4px; cursor: pointer;
+    font-family: 'Orbitron', sans-serif; font-size: 0.8rem;
+    transition: all 0.3s; box-shadow: 0 0 10px rgba(14, 165, 233, 0.3);
+    text-transform: uppercase; letter-spacing: 1px;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: 0 0 20px rgba(14, 165, 233, 0.6); }
+.btn.ghost { background: transparent; border: 1px solid var(--accent-cyan); color: var(--accent-cyan); box-shadow: none; }
+.btn.ghost:hover { background: rgba(0, 242, 255, 0.1); box-shadow: 0 0 15px rgba(0, 242, 255, 0.2); }
+.btn.success { background: linear-gradient(135deg, #059669 0%, #10b981 100%); }
+
+input, select, textarea {
+    background: var(--input-bg); border: 1px solid var(--border-color);
+    color: var(--primary-text); padding: 8px 12px; border-radius: 4px;
+    font-family: 'Roboto Mono', monospace; outline: none; transition: border-color 0.3s;
+}
+input:focus, select:focus, textarea:focus { border-color: var(--accent-cyan); box-shadow: 0 0 10px rgba(0, 242, 255, 0.1); }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--secondary-text); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent-cyan); }

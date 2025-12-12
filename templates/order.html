@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+
+{% block head_extra %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.css" />
+<link rel="stylesheet" href="{{ url_for('static', filename='css/order.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="order-layout">
+    <div class="left-panel">
+        <div class="card" style="padding:15px; border-color: var(--border-color);">
+            <div style="margin-bottom:15px; display:flex; justify-content:space-between; align-items:center;">
+                <span style="font-family:'Orbitron'; color:var(--accent-green);">区域选择 / AREA SELECTOR</span>
+                <span style="font-family:'Roboto Mono'; font-size:0.9rem;">
+                    SELECTED: <strong id="areaText" style="color:var(--accent-cyan); font-size:1.2em;">0</strong> km²
+                </span>
+            </div>
+            <div id="map"></div>
+            <div style="margin-top:5px; font-size:0.8rem; color:var(--secondary-text); display:flex; justify-content:space-between; gap:8px; align-items:center;">
+            <span>* Use toolbar to draw polygons.</span>
+
+            <div style="display:flex; gap:8px; align-items:center;">
+                <button class="btn ghost" id="btnExportGeoJSON" style="padding:4px 10px; font-size:12px;">EXPORT GEOJSON</button>
+                <button class="btn ghost" id="btnImportGeom" style="padding:4px 10px; font-size:12px;">IMPORT</button>
+                <button class="btn ghost" id="btnClearGeom" style="padding:4px 10px; font-size:12px;">CLEAR MAP</button>
+            </div>
+
+            <input id="fileGeom" type="file" style="display:none"
+                    accept=".geojson,.json,application/geo+json,.zip" />
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>AVAILABLE MODULES / 产品列表</h3>
+            <input type="text" id="search" placeholder="Search modules..." style="width:100%; margin-bottom:20px; box-sizing:border-box;">
+            <div id="products" class="products-list">
+                <div style="grid-column:1/-1; text-align:center; padding:20px; color:var(--secondary-text);">LOADING DATA STREAM...</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="right-panel">
+        <div class="cart-box">
+            <div class="cart-header">🛒 购物车 / ORDER MANIFEST</div>
+            <div class="cart-items" id="cartBody">
+                <div style="text-align:center; color:var(--secondary-text); margin-top:30px; font-family:'Roboto Mono';">
+                    [SYSTEM READY]<br>Select items to initialize
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div style="display:flex; justify-content:space-between; margin-bottom:10px; color:var(--secondary-text); font-size:0.9rem;">
+                    <span>SUBTOTAL</span>
+                    <span id="subtotal" style="font-family:'Roboto Mono'">¥0.00</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; font-size:1.4rem; font-weight:bold; color:var(--accent-cyan); font-family:'Orbitron'; margin-bottom:15px;">
+                    <span>TOTAL</span>
+                    <span id="total">¥0.00</span>
+                </div>
+                <button id="btnCheckout" class="btn success" style="width:100%; font-size:1rem; padding:12px;">CHECKOUT / 结算</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<dialog id="dlg">
+    <div class="dialog-header">
+        <strong id="dlgTitle" style="font-family:'Orbitron'; color:var(--accent-cyan);">PRODUCT</strong>
+        <button onclick="document.getElementById('dlg').close()" style="background:none; border:none; color:var(--primary-text); cursor:pointer; font-size:1.5rem;">&times;</button>
+    </div>
+    <div class="dialog-body">
+        <p id="dlgDesc" style="color:var(--secondary-text); margin-bottom:20px; font-size:0.9rem;"></p>
+        <div style="background:rgba(0,0,0,0.2); padding:15px; border-radius:4px; font-size:0.9rem; border:1px solid var(--border-color);">
+            <p><strong>UNIT PRICE:</strong> <span id="dlgPrice" style="color:var(--accent-green); font-family:'Roboto Mono'"></span> / <span id="dlgUnit"></span></p>
+            <p><strong>PROVIDER:</strong> <span id="dlgProvider" style="color:var(--secondary-text);"></span></p>
+        </div>
+        
+        <div id="dlgAreaWrap" style="margin-top:20px; display:none; border:1px dashed var(--accent-purple); padding:15px; background:rgba(188, 19, 254, 0.05);">
+            <label style="display:block; font-size:0.8rem; color:var(--accent-purple); margin-bottom:8px; font-weight:bold;">
+                ⚠ AREA REQUIRED (km²)
+            </label>
+            <input id="dlgArea" type="number" step="0.01" style="width:100%; box-sizing:border-box;">
+        </div>
+
+        <div style="margin-top:25px; display:flex; align-items:center; justify-content:space-between;">
+            <div style="display:flex; align-items:center; gap:10px;">
+                <label>QTY:</label>
+                <input id="dlgQty" type="number" value="1" min="1" style="width:60px;">
+            </div>
+            <button class="btn" id="dlgAdd">ADD TO CART</button>
+        </div>
+    </div>
+</dialog>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.js"></script>
+<script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+<script src="{{ url_for('static', filename='js/order.js') }}"></script>
+{% endblock %}

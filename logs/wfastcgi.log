@@ -1,0 +1,1308 @@
+2025-12-02 21:27:49.028429: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-02 21:27:49.028429: wfastcgi.py 3.0.0 initialized
+2025-12-02 21:27:52.270598: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-02 21:27:52.274738: wfastcgi.py 3.0.0 initialized
+2025-12-02 21:34:13.458889: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-02 21:34:13.458889: Running on_exit tasks
+2025-12-02 21:34:13.458889: wfastcgi.py 3.0.0 closed
+2025-12-02 21:34:16.700425: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-02 21:34:16.700425: Running on_exit tasks
+2025-12-02 21:34:16.700425: wfastcgi.py 3.0.0 closed
+2025-12-03 15:16:13.603447: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-03 15:16:13.603447: wfastcgi.py 3.0.0 initialized
+2025-12-03 15:16:17.720914: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-03 15:16:17.725943: wfastcgi.py 3.0.0 initialized
+2025-12-03 15:22:01.019017: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-03 15:22:01.020015: Running on_exit tasks
+2025-12-03 15:22:01.020015: wfastcgi.py 3.0.0 closed
+2025-12-03 15:22:07.159126: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-03 15:22:07.159126: Running on_exit tasks
+2025-12-03 15:22:07.160095: wfastcgi.py 3.0.0 closed
+2025-12-03 19:19:38.593336: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-03 19:19:38.594414: wfastcgi.py 3.0.0 initialized
+2025-12-03 19:22:46.007695: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-03 19:22:46.008694: wfastcgi.py 3.0.0 initialized
+2025-12-03 19:29:10.435546: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-03 19:29:10.437253: Running on_exit tasks
+2025-12-03 19:29:10.438347: wfastcgi.py 3.0.0 closed
+2025-12-03 19:29:32.996542: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-03 19:29:32.999845: Running on_exit tasks
+2025-12-03 19:29:32.999845: wfastcgi.py 3.0.0 closed
+2025-12-03 21:26:27.292481: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-03 21:26:27.292481: wfastcgi.py 3.0.0 initialized
+2025-12-03 21:26:27.991252: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-03 21:26:27.991252: wfastcgi.py 3.0.0 initialized
+2025-12-03 21:26:27.995728: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-03 21:26:27.995728: wfastcgi.py 3.0.0 initialized
+2025-12-03 21:32:16.684513: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-03 21:32:16.684513: Running on_exit tasks
+2025-12-03 21:32:16.684513: wfastcgi.py 3.0.0 closed
+2025-12-03 21:32:17.358391: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-03 21:32:17.359392: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-03 21:32:17.359392: Running on_exit tasks
+2025-12-03 21:32:17.360391: Running on_exit tasks
+2025-12-03 21:32:17.360391: wfastcgi.py 3.0.0 closed
+2025-12-03 21:32:17.361395: wfastcgi.py 3.0.0 closed
+2025-12-03 22:10:02.161573: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-03 22:10:02.163191: wfastcgi.py 3.0.0 initialized
+2025-12-03 22:10:09.805144: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-03 22:10:09.805144: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-03 22:10:09.805144: wfastcgi.py 3.0.0 initialized
+2025-12-03 22:10:09.810207: wfastcgi.py 3.0.0 initialized
+2025-12-03 22:16:26.149469: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-03 22:16:26.149469: Running on_exit tasks
+2025-12-03 22:16:26.149469: wfastcgi.py 3.0.0 closed
+2025-12-03 22:16:34.192886: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-03 22:16:34.192886: Running on_exit tasks
+wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-03 22:16:34.192886: wfastcgi.py 3.0.0 closed
+2025-12-03 22:16:34.192886: Running on_exit tasks
+2025-12-03 22:16:34.198256: wfastcgi.py 3.0.0 closed
+2025-12-04 09:17:09.708625: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 09:17:09.709841: wfastcgi.py 3.0.0 initialized
+2025-12-04 09:17:10.407615: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 09:17:10.408622: wfastcgi.py 3.0.0 initialized
+2025-12-04 09:17:10.408622: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 09:17:10.408622: wfastcgi.py 3.0.0 initialized
+2025-12-04 09:24:08.976922: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 09:24:08.977926: Running on_exit tasks
+2025-12-04 09:24:08.979436: wfastcgi.py 3.0.0 closed
+2025-12-04 09:24:09.767088: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 09:24:09.767088: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 09:24:09.769170: Running on_exit tasks
+2025-12-04 09:24:09.769170: Running on_exit tasks
+2025-12-04 09:24:09.770171: wfastcgi.py 3.0.0 closed
+2025-12-04 09:24:09.770171: wfastcgi.py 3.0.0 closed
+2025-12-04 09:45:11.718937: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 09:45:11.723495: wfastcgi.py 3.0.0 initialized
+2025-12-04 09:45:12.396519: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 09:45:12.398099: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 09:45:12.398099: wfastcgi.py 3.0.0 initialized
+2025-12-04 09:45:12.399181: wfastcgi.py 3.0.0 initialized
+2025-12-04 09:51:01.097936: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 09:51:01.097936: Running on_exit tasks
+2025-12-04 09:51:01.098930: wfastcgi.py 3.0.0 closed
+2025-12-04 09:51:01.796383: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 09:51:01.797099: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 09:51:01.798136: Running on_exit tasks
+2025-12-04 09:51:01.798136: Running on_exit tasks
+2025-12-04 09:51:01.799137: wfastcgi.py 3.0.0 closed
+2025-12-04 09:51:01.799137: wfastcgi.py 3.0.0 closed
+2025-12-04 09:54:29.495067: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 09:54:29.496064: wfastcgi.py 3.0.0 initialized
+2025-12-04 09:54:30.185303: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 09:54:30.185303: wfastcgi.py 3.0.0 initialized
+2025-12-04 09:54:30.185303: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 09:54:30.190924: wfastcgi.py 3.0.0 initialized
+2025-12-04 09:59:43.872609: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 09:59:43.872609: Running on_exit tasks
+2025-12-04 09:59:43.872609: wfastcgi.py 3.0.0 closed
+2025-12-04 09:59:44.572281: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 09:59:44.573280: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 09:59:44.575038: Running on_exit tasks
+2025-12-04 09:59:44.576320: wfastcgi.py 3.0.0 closed
+2025-12-04 09:59:44.576320: wfastcgi.py 3.0.0 closed
+2025-12-04 10:47:42.080249: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 10:47:42.081249: wfastcgi.py 3.0.0 initialized
+2025-12-04 10:47:42.771701: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 10:47:42.771701: wfastcgi.py 3.0.0 initialized
+2025-12-04 10:47:42.771701: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-04 10:47:42.771701: wfastcgi.py 3.0.0 initialized
+2025-12-04 10:52:56.450724: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 10:52:56.451729: Running on_exit tasks
+2025-12-04 10:52:56.452726: wfastcgi.py 3.0.0 closed
+2025-12-04 10:52:57.775996: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 10:52:57.775996: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-04 10:52:57.780757: Running on_exit tasks
+2025-12-04 10:52:57.780757: Running on_exit tasks
+2025-12-04 10:52:57.784858: wfastcgi.py 3.0.0 closed
+2025-12-05 10:20:22.739052: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-05 10:20:22.740080: wfastcgi.py 3.0.0 initialized
+2025-12-05 10:20:23.414986: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-05 10:20:23.416584: wfastcgi.py 3.0.0 initialized
+2025-12-05 10:20:23.426272: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-05 10:20:23.427372: wfastcgi.py 3.0.0 initialized
+2025-12-05 10:20:30.554635: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-05 10:20:30.555646: wfastcgi.py 3.0.0 initialized
+2025-12-05 10:25:37.819406: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-05 10:25:37.819406: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-05 10:25:37.820415: Running on_exit tasks
+2025-12-05 10:25:37.820960: Running on_exit tasks
+2025-12-05 10:25:37.820960: wfastcgi.py 3.0.0 closed
+2025-12-05 10:25:37.820960: wfastcgi.py 3.0.0 closed
+2025-12-05 10:25:44.958404: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-05 10:25:44.958404: Running on_exit tasks
+2025-12-05 10:25:44.958404: wfastcgi.py 3.0.0 closed
+2025-12-05 10:26:11.130688: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-05 10:26:11.130688: Running on_exit tasks
+2025-12-05 10:26:11.130688: wfastcgi.py 3.0.0 closed
+2025-12-05 10:43:42.272984: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-05 10:43:42.273983: wfastcgi.py 3.0.0 initialized
+2025-12-05 10:43:42.960178: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-05 10:43:42.961178: wfastcgi.py 3.0.0 initialized
+2025-12-05 10:43:42.961178: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-05 10:43:42.962178: wfastcgi.py 3.0.0 initialized
+2025-12-05 10:48:56.697742: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-05 10:48:56.697742: Running on_exit tasks
+2025-12-05 10:48:56.698739: wfastcgi.py 3.0.0 closed
+2025-12-05 10:48:57.347854: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-05 10:48:57.348768: Running on_exit tasks
+2025-12-05 10:48:57.348768: wfastcgi.py 3.0.0 closed
+2025-12-05 10:55:57.353379: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-05 10:55:57.354377: Running on_exit tasks
+2025-12-05 10:55:57.354377: wfastcgi.py 3.0.0 closed
+2025-12-06 21:00:28.724600: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-06 21:00:28.725946: wfastcgi.py 3.0.0 initialized
+2025-12-06 21:00:29.441074: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-06 21:00:29.442072: wfastcgi.py 3.0.0 initialized
+2025-12-06 21:00:29.444228: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-06 21:00:29.445226: wfastcgi.py 3.0.0 initialized
+2025-12-06 21:06:17.300306: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-06 21:06:17.300306: Running on_exit tasks
+2025-12-06 21:06:17.300306: wfastcgi.py 3.0.0 closed
+2025-12-06 21:06:18.804049: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-06 21:06:18.804049: Running on_exit tasks
+2025-12-06 21:06:18.808639: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-06 21:06:18.808639: Running on_exit tasks
+d
+2025-12-06 21:06:18.808639: wfastcgi.py 3.0.0 closed
+2025-12-06 21:32:43.172362: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-06 21:32:43.173366: wfastcgi.py 3.0.0 initialized
+2025-12-06 21:32:43.868467: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-06 21:32:43.869463: wfastcgi.py 3.0.0 initialized
+2025-12-06 21:32:43.876990: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-06 21:32:43.877989: wfastcgi.py 3.0.0 initialized
+2025-12-06 21:37:57.514458: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-06 21:37:57.515458: Running on_exit tasks
+2025-12-06 21:37:57.516453: wfastcgi.py 3.0.0 closed
+2025-12-06 21:37:58.235221: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-06 21:37:58.235221: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-06 21:37:58.236222: Running on_exit tasks
+2025-12-06 21:37:58.236222: Running on_exit tasks
+2025-12-06 21:37:58.237221: wfastcgi.py 3.0.0 closed
+2025-12-06 21:37:58.237221: wfastcgi.py 3.0.0 closed
+2025-12-06 22:10:57.969352: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-06 22:10:57.970358: wfastcgi.py 3.0.0 initialized
+2025-12-06 22:10:58.716563: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-06 22:10:58.717570: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-06 22:10:58.718125: wfastcgi.py 3.0.0 initialized
+2025-12-06 22:10:58.719137: wfastcgi.py 3.0.0 initialized
+2025-12-06 22:25:31.062634: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-06 22:25:31.063910: Running on_exit tasks
+2025-12-06 22:25:31.064632: wfastcgi.py 3.0.0 closed
+2025-12-06 22:25:33.040169: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-06 22:25:33.041202: Running on_exit tasks
+2025-12-06 22:25:33.041202: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-06 22:25:33.042203: wfastcgi.py 3.0.0 closed
+2025-12-06 22:25:33.043722: Running on_exit tasks
+2025-12-06 22:25:33.043722: wfastcgi.py 3.0.0 closed
+2025-12-07 20:41:58.422866: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 20:41:58.422866: wfastcgi.py 3.0.0 initialized
+2025-12-07 20:41:59.095118: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 20:41:59.095118: wfastcgi.py 3.0.0 initialized
+2025-12-07 20:41:59.105370: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 20:41:59.105370: wfastcgi.py 3.0.0 initialized
+2025-12-07 20:47:11.979247: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-07 20:47:11.979247: Running on_exit tasks
+2025-12-07 20:47:11.981662: wfastcgi.py 3.0.0 closed
+2025-12-07 20:47:13.488313: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-07 20:47:13.493083: Running on_exit tasks
+2025-12-07 20:47:13.493083: wfastcgi.py 3.0.0 closed
+2025-12-07 20:47:13.493083: wfastcgi.py 3.0.0 closed
+2025-12-07 21:37:12.102226: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 21:37:12.102909: wfastcgi.py 3.0.0 initialized
+2025-12-07 21:37:12.799674: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 21:37:12.800948: wfastcgi.py 3.0.0 initialized
+2025-12-07 21:37:12.802960: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 21:37:12.803949: wfastcgi.py 3.0.0 initialized
+2025-12-07 21:41:28.281929: wfastcgi.py exiting because controllers\auth_controller.py has changed, matching .*((\.py)|(\.config))$
+2025-12-07 21:41:28.281929: wfastcgi.py exiting because controllers\auth_controller.py has changed, matching .*((\.py)|(\.config))$
+2025-12-07 21:41:28.281929: wfastcgi.py exiting because controllers\auth_controller.py has changed, matching .*((\.py)|(\.config))$
+2025-12-07 21:41:28.281929: Running on_exit tasks
+2025-12-07 21:41:28.281929: Running on_exit tasks
+2025-12-07 21:41:28.286195: Running on_exit tasks
+2025-12-07 22:00:01.301412: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 22:00:01.304547: wfastcgi.py 3.0.0 initialized
+2025-12-07 22:00:01.998218: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 22:00:01.999238: wfastcgi.py 3.0.0 initialized
+2025-12-07 22:00:02.009060: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 22:00:02.010066: wfastcgi.py 3.0.0 initialized
+2025-12-07 22:05:15.690065: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-07 22:05:15.692480: Running on_exit tasks
+2025-12-07 22:05:15.692480: wfastcgi.py 3.0.0 closed
+2025-12-07 22:05:16.372808: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-07 22:05:16.372808: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-07 22:05:16.372808: Running on_exit tasks
+2025-12-07 22:05:16.372808: Running on_exit tasks
+2025-12-07 22:05:16.377443: wfastcgi.py 3.0.0 closed
+2025-12-07 22:05:16.377443: wfastcgi.py 3.0.0 closed
+2025-12-07 22:07:23.921661: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 22:07:23.921661: wfastcgi.py 3.0.0 initialized
+2025-12-07 22:07:24.620297: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 22:07:24.622816: wfastcgi.py 3.0.0 initialized
+2025-12-07 22:07:24.622816: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-07 22:07:24.623818: wfastcgi.py 3.0.0 initialized
+2025-12-07 22:12:38.322994: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-07 22:12:38.325476: Running on_exit tasks
+2025-12-07 22:12:38.325476: wfastcgi.py 3.0.0 closed
+2025-12-07 22:12:39.018662: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-07 22:12:39.018662: Running on_exit tasks
+2025-12-07 22:12:39.018662: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-07 22:12:39.018662: Running on_exit tasks
+2025-12-07 22:12:39.018662: wfastcgi.py 3.0.0 closed
+2025-12-07 22:12:39.023876: wfastcgi.py 3.0.0 closed
+2025-12-08 18:16:25.315314: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-08 18:16:25.317321: wfastcgi.py 3.0.0 initialized
+2025-12-08 18:16:25.994312: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-08 18:16:25.996095: wfastcgi.py 3.0.0 initialized
+2025-12-08 18:16:26.002109: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-08 18:16:26.003108: wfastcgi.py 3.0.0 initialized
+2025-12-08 18:21:38.341772: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-08 18:21:38.341772: Running on_exit tasks
+2025-12-08 18:21:38.341772: wfastcgi.py 3.0.0 closed
+2025-12-08 18:21:40.391057: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-08 18:21:40.391057: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-08 18:21:40.391057: Running on_exit tasks
+2025-12-08 18:21:40.395131: wfastcgi.py 3.0.0 closed
+2025-12-08 18:21:40.396142: wfastcgi.py 3.0.0 closed
+2025-12-08 19:17:18.889901: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-08 19:17:18.889901: wfastcgi.py 3.0.0 initialized
+2025-12-08 19:24:18.267764: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-08 19:24:18.268769: Running on_exit tasks
+2025-12-08 19:24:18.269769: wfastcgi.py 3.0.0 closed
+2025-12-08 19:29:16.842431: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-08 19:29:16.844937: wfastcgi.py 3.0.0 initialized
+2025-12-08 19:34:31.229998: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-08 19:34:31.231314: Running on_exit tasks
+2025-12-08 19:34:31.231314: wfastcgi.py 3.0.0 closed
+2025-12-09 13:48:44.164010: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-09 13:48:44.164010: wfastcgi.py 3.0.0 initialized
+2025-12-09 13:48:44.868753: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-09 13:48:44.868753: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-09 13:48:44.868753: wfastcgi.py 3.0.0 initialized
+2025-12-09 13:48:44.873543: wfastcgi.py 3.0.0 initialized
+2025-12-09 13:54:32.620543: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-09 13:54:32.625710: Running on_exit tasks
+2025-12-09 13:54:32.625710: wfastcgi.py 3.0.0 closed
+2025-12-09 13:54:34.239030: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-09 13:54:34.239030: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-09 13:54:34.244422: Running on_exit tasks
+2025-12-09 13:54:34.244422: Running on_exit tasks
+2025-12-09 13:54:34.244422: wfastcgi.py 3.0.0 closed
+2025-12-11 17:51:13.489340: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-11 17:51:13.490260: wfastcgi.py 3.0.0 initialized
+2025-12-11 17:51:14.185727: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-11 17:51:14.186789: wfastcgi.py 3.0.0 initialized
+2025-12-11 17:51:14.187804: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-11 17:51:14.190354: wfastcgi.py 3.0.0 initialized
+2025-12-11 17:57:02.788494: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-11 17:57:02.788494: Running on_exit tasks
+2025-12-11 17:57:02.791516: wfastcgi.py 3.0.0 closed
+2025-12-11 17:57:03.556057: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-11 17:57:03.556057: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-11 17:57:03.556057: Running on_exit tasks
+2025-12-11 17:57:03.556057: Running on_exit tasks
+2025-12-11 17:57:03.556057: wfastcgi.py 3.0.0 closed
+2025-12-11 17:57:03.564014: wfastcgi.py 3.0.0 closed
+2025-12-11 18:03:18.317284: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-11 18:03:18.319609: wfastcgi.py 3.0.0 initialized
+2025-12-11 18:03:19.054498: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-11 18:03:19.066764: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-11 18:03:19.067546: wfastcgi.py 3.0.0 initialized
+2025-12-11 18:03:19.067546: wfastcgi.py 3.0.0 initialized
+2025-12-11 18:10:52.695205: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-11 18:10:52.695205: Running on_exit tasks
+2025-12-11 18:10:52.695205: wfastcgi.py 3.0.0 closed
+2025-12-11 18:10:53.441558: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-11 18:10:53.441558: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-11 18:10:53.441558: Running on_exit tasks
+2025-12-11 18:10:53.441558: Running on_exit tasks
+2025-12-11 18:10:53.441558: wfastcgi.py 3.0.0 closed
+2025-12-11 18:10:53.441558: wfastcgi.py 3.0.0 closed
+2025-12-12 08:50:07.249118: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 08:50:07.250117: wfastcgi.py 3.0.0 initialized
+2025-12-12 08:50:07.941068: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 08:50:07.941068: wfastcgi.py 3.0.0 initialized
+2025-12-12 08:50:07.946498: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 08:50:07.946498: wfastcgi.py 3.0.0 initialized
+2025-12-12 08:58:50.722716: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 08:58:50.722716: Running on_exit tasks
+2025-12-12 08:58:50.722716: wfastcgi.py 3.0.0 closed
+2025-12-12 08:58:52.326332: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 08:58:52.329118: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 08:58:52.329118: Running on_exit tasks
+2025-12-12 08:58:52.329118: Running on_exit tasks
+2025-12-12 08:58:52.329118: wfastcgi.py 3.0.0 closed
+2025-12-12 08:58:52.329118: wfastcgi.py 3.0.0 closed
+2025-12-12 09:09:09.826931: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:09:09.826931: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:14:24.234013: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 09:14:24.236448: Running on_exit tasks
+2025-12-12 09:14:24.236767: wfastcgi.py 3.0.0 closed
+2025-12-12 09:18:45.696638: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:18:45.697506: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:20:30.313247: wfastcgi.py exiting because app.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:20:30.314782: Running on_exit tasks
+2025-12-12 09:20:32.896243: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:20:32.898492: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:20:33.556772: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:20:33.561987: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:20:33.562429: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:20:33.562429: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:20:46.767435: wfastcgi.py exiting because app.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:20:46.767435: wfastcgi.py exiting because app.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:20:46.770056: Running on_exit tasks
+2025-12-12 09:20:46.772522: Running on_exit tasks
+2025-12-12 09:20:46.772522: Running on_exit tasks
+2025-12-12 09:22:10.820222: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:22:10.820222: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:22:11.489361: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:22:11.491286: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:22:11.492608: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:22:11.493631: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:24:38.545818: wfastcgi.py exiting because web.config has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:24:38.547754: wfastcgi.py exiting because web.config has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:24:38.547754: Running on_exit tasks
+2025-12-12 09:24:38.547754: Running on_exit tasks
+2025-12-12 09:24:38.551653: Running on_exit tasks
+2025-12-12 09:25:24.253628: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:25:24.253628: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:25:24.956475: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:25:24.959998: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:25:24.968748: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:25:24.972156: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:25:30.864126: wfastcgi.py exiting because app.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:25:30.864126: wfastcgi.py exiting because app.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:25:30.867927: wfastcgi.py exiting because app.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:25:30.867927: Running on_exit tasks
+2025-12-12 09:25:30.867927: Running on_exit tasks
+2025-12-12 09:25:30.873587: Running on_exit tasks
+2025-12-12 09:28:33.332960: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:28:33.334848: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:28:34.021995: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:28:34.023038: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:28:34.024039: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:28:34.024605: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:29:28.609340: wfastcgi.py exiting because web.config has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:29:28.610341: Running on_exit tasks
+2025-12-12 09:29:28.611829: Running on_exit tasks
+2025-12-12 09:29:28.615259: Running on_exit tasks
+2025-12-12 09:29:33.424730: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:29:33.428280: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:29:34.115665: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:29:34.116663: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:29:34.128664: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:29:34.128664: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:29:54.720746: wfastcgi.py exiting because web.config has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:29:54.722750: wfastcgi.py exiting because web.config has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:29:54.724745: Running on_exit tasks
+ause web.config has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:29:54.726747: Running on_exit tasks
+2025-12-12 09:29:54.727747: Running on_exit tasks
+2025-12-12 09:33:20.589218: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:33:20.590225: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:33:21.276559: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:33:21.276559: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:33:21.276559: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:33:21.280378: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:35:44.750094: wfastcgi.py exiting because web.config has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:35:44.751397: wfastcgi.py exiting because web.config has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:35:44.754131: Running on_exit tasks
+2025-12-12 09:35:44.754131: wfastcgi.py exiting because web.config has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:35:44.754131: Running on_exit tasks
+2025-12-12 09:35:44.756139: Running on_exit tasks
+2025-12-12 09:35:57.171626: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:35:57.174943: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:35:59.267064: wfastcgi.py exiting because app.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:35:59.267064: Running on_exit tasks
+2025-12-12 09:36:14.342926: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:36:14.342926: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:36:14.997156: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:36:14.997677: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:36:15.006676: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:36:15.006676: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:37:51.055211: wfastcgi.py exiting because controllers\api_controller.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:37:51.055211: wfastcgi.py exiting because controllers\api_controller.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:37:51.057343: wfastcgi.py exiting because controllers\api_controller.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:37:51.057829: Running on_exit tasks
+2025-12-12 09:37:51.057829: Running on_exit tasks
+2025-12-12 09:37:51.061483: Running on_exit tasks
+2025-12-12 09:38:20.061427: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:38:20.061427: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:38:20.761400: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:38:20.761400: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:38:20.765373: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:38:20.765373: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:38:43.450197: wfastcgi.py exiting because controllers\api_controller.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:38:43.454138: wfastcgi.py exiting because controllers\api_controller.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:38:43.454615: wfastcgi.py exiting because controllers\api_controller.py has changed, matching .*((\.py)|(\.config))$
+2025-12-12 09:38:43.455201: Running on_exit tasks
+2025-12-12 09:38:43.457713: Running on_exit tasks
+2025-12-12 09:39:55.378557: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:39:55.378557: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:39:56.127056: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:39:56.131386: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:39:56.130870: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:39:56.131386: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:45:09.718272: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 09:45:09.718272: Running on_exit tasks
+2025-12-12 09:45:09.718272: wfastcgi.py 3.0.0 closed
+2025-12-12 09:45:10.444478: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 09:45:10.444478: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 09:45:10.444478: Running on_exit tasks
+2025-12-12 09:45:10.444478: Running on_exit tasks
+2025-12-12 09:45:10.448941: wfastcgi.py 3.0.0 closed
+2025-12-12 09:45:10.448941: wfastcgi.py 3.0.0 closed
+2025-12-12 09:46:01.311552: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:46:01.314818: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:46:02.002775: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:46:02.003785: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:46:02.014871: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:46:02.014871: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:53:35.710536: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 09:53:35.715276: Running on_exit tasks
+2025-12-12 09:53:35.715276: wfastcgi.py 3.0.0 closed
+2025-12-12 09:53:36.386019: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 09:53:36.387924: Running on_exit tasks
+2025-12-12 09:53:36.387924: wfastcgi.py 3.0.0 closed
+2025-12-12 09:53:36.387924: wfastcgi.py 3.0.0 closed
+2025-12-12 09:55:41.117971: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:55:41.117971: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:55:41.807060: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:55:41.808060: wfastcgi.py 3.0.0 initialized
+2025-12-12 09:55:41.810930: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 09:55:41.810930: wfastcgi.py 3.0.0 initialized
+2025-12-12 10:05:35.482498: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 10:05:35.482498: Running on_exit tasks
+2025-12-12 10:05:35.487551: wfastcgi.py 3.0.0 closed
+2025-12-12 10:05:36.194996: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 10:05:36.194996: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 10:05:36.194996: Running on_exit tasks
+2025-12-12 10:05:36.199883: Running on_exit tasks
+2025-12-12 10:05:36.199883: wfastcgi.py 3.0.0 closed
+2025-12-12 10:05:36.199883: wfastcgi.py 3.0.0 closed
+2025-12-12 10:10:34.866783: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 10:10:34.866783: wfastcgi.py 3.0.0 initialized
+2025-12-12 10:10:35.528337: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 10:10:35.528337: wfastcgi.py 3.0.0 initialized
+2025-12-12 10:10:35.540853: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 10:10:35.543933: wfastcgi.py 3.0.0 initialized
+2025-12-12 10:18:09.263525: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 10:18:09.264716: Running on_exit tasks
+2025-12-12 10:18:09.264716: wfastcgi.py 3.0.0 closed
+2025-12-12 10:18:09.943547: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 10:18:09.943988: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 10:18:09.944377: Running on_exit tasks
+2025-12-12 10:18:09.944377: Running on_exit tasks
+2025-12-12 10:18:09.946425: wfastcgi.py 3.0.0 closed
+2025-12-12 10:18:09.946425: wfastcgi.py 3.0.0 closed
+2025-12-12 10:53:28.363428: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 10:53:28.366811: wfastcgi.py 3.0.0 initialized
+2025-12-12 10:53:29.068393: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 10:53:29.069387: wfastcgi.py 3.0.0 initialized
+2025-12-12 10:53:29.076393: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 10:53:29.077386: wfastcgi.py 3.0.0 initialized
+2025-12-12 10:58:42.714129: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 10:58:42.714129: Running on_exit tasks
+2025-12-12 10:58:42.714129: wfastcgi.py 3.0.0 closed
+2025-12-12 10:58:43.432779: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 10:58:43.432779: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 10:58:43.436480: Running on_exit tasks
+2025-12-12 10:58:43.436480: Running on_exit tasks
+2025-12-12 10:58:43.437918: wfastcgi.py 3.0.0 closed
+2025-12-12 11:07:53.555140: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 11:07:53.559484: wfastcgi.py 3.0.0 initialized
+2025-12-12 11:07:54.259792: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 11:07:54.260788: wfastcgi.py 3.0.0 initialized
+2025-12-12 11:07:54.264683: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 11:07:54.265676: wfastcgi.py 3.0.0 initialized
+2025-12-12 11:14:17.906434: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 11:14:17.907436: Running on_exit tasks
+2025-12-12 11:14:17.908436: wfastcgi.py 3.0.0 closed
+2025-12-12 11:14:18.652855: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 11:14:18.654868: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 11:14:18.654868: Running on_exit tasks
+2025-12-12 11:14:18.654868: Running on_exit tasks
+2025-12-12 11:14:18.657136: wfastcgi.py 3.0.0 closed
+2025-12-12 11:14:18.657136: wfastcgi.py 3.0.0 closed
+2025-12-12 14:35:01.452854: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 14:35:01.452854: wfastcgi.py 3.0.0 initialized
+2025-12-12 14:46:08.423261: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 14:46:08.424228: wfastcgi.py 3.0.0 initialized
+2025-12-12 14:46:09.148042: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 14:46:09.148042: wfastcgi.py 3.0.0 initialized
+2025-12-12 14:46:09.149532: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 14:46:09.150702: wfastcgi.py 3.0.0 initialized
+2025-12-12 14:51:22.315113: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 14:51:22.316112: Running on_exit tasks
+2025-12-12 14:51:22.316112: wfastcgi.py 3.0.0 closed
+2025-12-12 14:51:23.492380: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 14:51:23.493437: Running on_exit tasks
+2025-12-12 14:51:23.494434: wfastcgi.py 3.0.0 closed
+2025-12-12 14:56:38.506725: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 14:56:38.508258: Running on_exit tasks
+2025-12-12 14:56:38.509268: wfastcgi.py 3.0.0 closed
+2025-12-12 15:07:09.532917: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 15:07:09.534917: wfastcgi.py 3.0.0 initialized
+2025-12-12 15:12:10.162216: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 15:12:10.164214: wfastcgi.py 3.0.0 initialized
+2025-12-12 15:12:10.175383: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 15:12:10.176386: wfastcgi.py 3.0.0 initialized
+2025-12-12 15:17:24.552013: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 15:17:24.553012: Running on_exit tasks
+2025-12-12 15:17:24.554012: wfastcgi.py 3.0.0 closed
+2025-12-12 15:17:38.909291: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 15:17:38.910303: Running on_exit tasks
+2025-12-12 15:17:38.911301: wfastcgi.py 3.0.0 closed
+2025-12-12 15:18:34.542214: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 15:18:34.543217: Running on_exit tasks
+2025-12-12 15:18:34.544218: wfastcgi.py 3.0.0 closed
+2025-12-12 15:23:51.272858: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 15:23:51.274034: wfastcgi.py 3.0.0 initialized
+2025-12-12 15:25:18.440979: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 15:25:18.441497: wfastcgi.py 3.0.0 initialized
+2025-12-12 15:25:42.091583: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 15:25:42.091583: wfastcgi.py 3.0.0 initialized
+2025-12-12 15:35:30.619582: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 15:35:30.621621: Running on_exit tasks
+2025-12-12 15:35:30.622641: wfastcgi.py 3.0.0 closed
+2025-12-12 15:35:36.499145: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 15:35:36.500683: Running on_exit tasks
+2025-12-12 15:35:36.501601: wfastcgi.py 3.0.0 closed
+2025-12-12 15:38:42.842536: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 15:38:42.842536: Running on_exit tasks
+2025-12-12 15:38:42.842536: wfastcgi.py 3.0.0 closed
+2025-12-12 15:45:31.683057: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 15:45:31.686597: wfastcgi.py 3.0.0 initialized
+2025-12-12 15:52:31.084576: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 15:52:31.085566: Running on_exit tasks
+2025-12-12 15:52:31.086567: wfastcgi.py 3.0.0 closed
+2025-12-12 16:18:27.361741: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 16:18:27.362658: wfastcgi.py 3.0.0 initialized
+2025-12-12 16:18:28.064342: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 16:18:28.065850: wfastcgi.py 3.0.0 initialized
+2025-12-12 16:18:28.072527: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 16:18:28.072527: wfastcgi.py 3.0.0 initialized
+2025-12-12 16:23:40.774645: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 16:23:40.776381: Running on_exit tasks
+2025-12-12 16:23:40.776381: wfastcgi.py 3.0.0 closed
+2025-12-12 16:23:42.421931: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 16:23:42.423056: Running on_exit tasks
+2025-12-12 16:23:42.423056: wfastcgi.py 3.0.0 closed
+2025-12-12 16:23:42.437616: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 16:23:42.438602: Running on_exit tasks
+2025-12-12 16:23:42.438977: wfastcgi.py 3.0.0 closed
+2025-12-12 16:49:03.746040: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 16:49:03.747040: wfastcgi.py 3.0.0 initialized
+2025-12-12 16:49:04.462803: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 16:49:04.464912: wfastcgi.py 3.0.0 initialized
+2025-12-12 16:49:04.467978: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 16:49:04.468824: wfastcgi.py 3.0.0 initialized
+2025-12-12 16:54:18.109256: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 16:54:18.110766: Running on_exit tasks
+2025-12-12 16:54:18.111780: wfastcgi.py 3.0.0 closed
+2025-12-12 16:54:18.811755: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 16:54:18.812667: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProgramData\anaconda3\envs\pythonLearn1\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+           ^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2025-12-12 16:54:18.812667: Running on_exit tasks
+2025-12-12 16:54:18.814191: wfastcgi.py 3.0.0 closed
+2025-12-12 16:54:18.814191: Running on_exit tasks
+2025-12-12 16:54:18.815190: wfastcgi.py 3.0.0 closed
+2025-12-12 17:11:50.881802: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 17:11:50.883802: wfastcgi.py 3.0.0 initialized
+2025-12-12 17:11:51.601770: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 17:11:51.602375: wfastcgi.py 3.0.0 initialized
+2025-12-12 17:11:51.605935: wfastcgi.py will restart when files in E:\code\html_code\20251104_webgis_inclass\ are changed: .*((\.py)|(\.config))$
+2025-12-12 17:11:51.609095: wfastcgi.py 3.0.0 initialized

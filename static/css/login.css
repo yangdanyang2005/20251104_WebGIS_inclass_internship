@@ -1,0 +1,163 @@
+/* 【文件名: ./static/css/login.css】 */
+body {
+    background-color: #050a14;
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    color: #fff;
+    font-family: 'Roboto Mono', sans-serif;
+    overflow: hidden; /* 防止背景放大时出现滚动条 */
+}
+
+/* === 背景轮播样式 === */
+.bg-slideshow {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2; /* 最底层 */
+}
+
+.slide-item {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    /* 使用 ease-in-out 让切换更柔和，transition 时间设为 1.5 秒 */
+    transition: opacity 1.5s ease-in-out, transform 4s linear; 
+    transform: scale(1);
+    z-index: -2;
+}
+
+/* 激活状态：显示图片并带有轻微放大效果 */
+.slide-item.active {
+    opacity: 1;
+    transform: scale(1.05); /* 慢慢放大一点点，增加动态感 */
+}
+
+/* === 遮罩层 (Overlay) === */
+/* 保持原有的遮罩，确保文字可读性，层级在图片之上，卡片之下 */
+body::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(
+        135deg,
+        rgba(5, 10, 20, 0.5) 0%,
+        rgba(10, 20, 40, 0.3) 50%, /* 稍微调低一点中间的透明度，让背景图更明显 */
+        rgba(5, 10, 20, 0.5) 100%
+    );
+    z-index: -1;
+}
+
+.login-card {
+    /* 加深卡片背景，增强对比度 */
+    background: rgba(10, 15, 30, 0.85); 
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(0, 242, 255, 0.2);
+    padding: 40px;
+    width: 380px; 
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    z-index: 1; /* 确保卡片在最上层 */
+}
+
+/* === Logo 区域样式 === */
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-img {
+    height: 75px;
+    margin-right: 18px;
+    filter: drop-shadow(0 0 5px #00f2ff);
+}
+
+.logo-text {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    text-align: left;
+    line-height: 1.1;
+    letter-spacing: 1px;
+}
+
+.logo-sub {
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+    color: #64748b;
+    display: block;
+}
+
+/* === 表单与其他样式 === */
+h2 { 
+    font-family: 'Orbitron', sans-serif; 
+    color: #fff; 
+    font-size: 1.2rem;
+    margin: 0 0 25px 0;
+    letter-spacing: 2px; 
+    opacity: 0.9;
+}
+
+.form-group { margin-bottom: 20px; text-align: left; }
+label { display: block; margin-bottom: 5px; color: #94a3b8; font-size: 0.9rem; }
+
+input {
+    width: 100%;
+    padding: 10px;
+    padding-right: 40px; 
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid #334155;
+    color: #fff;
+    border-radius: 4px;
+    font-family: 'Roboto Mono';
+    box-sizing: border-box;
+    outline: none;
+    transition: all 0.3s;
+}
+input:focus { border-color: #00f2ff; box-shadow: 0 0 10px rgba(0, 242, 255, 0.2); background: rgba(0,0,0,0.6); }
+
+.password-wrapper { position: relative; width: 100%; }
+
+.toggle-password {
+    position: absolute;
+    right: 10px; top: 50%;
+    transform: translateY(-50%);
+    background: none; border: none; cursor: pointer; padding: 0;
+    display: flex; align-items: center; justify-content: center;
+    color: #94a3b8; transition: color 0.3s;
+}
+.toggle-password:hover { color: #00f2ff; }
+.toggle-password svg { width: 20px; height: 20px; }
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+    color: white; border: none; border-radius: 4px;
+    font-family: 'Orbitron'; cursor: pointer; font-size: 1rem;
+    margin-top: 10px;
+    transition: transform 0.2s;
+    text-transform: uppercase; letter-spacing: 1px;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(14, 165, 233, 0.4); }
+
+.error-msg { 
+    color: #ff4757; font-size: 0.9rem; margin-bottom: 15px; 
+    border: 1px solid #ff4757; padding: 8px;
+    background: rgba(255, 71, 87, 0.1); border-radius: 4px;
+}

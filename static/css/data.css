@@ -1,0 +1,201 @@
+/* 使用 repeat(3, 1fr) 将其分为等宽的 3 列 */
+.data-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+
+.terminal-box {
+    background: #0a0f1e; /* 终端始终深色 */
+    border: 1px solid #334155;
+    color: var(--accent-green);
+    padding: 15px;
+    font-family: 'Courier New', monospace;
+    height: 250px; overflow-y: auto; border-radius: 4px; white-space: pre-wrap;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5); font-size: 0.85rem;
+}
+
+/* --- 适配浅色模式：终端日志框 --- */
+[data-theme="light"] .terminal-box {
+    /* 1. 背景改为纯白 */
+    background: #ffffff;
+    
+    /* 2. 边框改为浅灰 */
+    border: 1px solid #cbd5e1;
+    
+    /* 3. 文字颜色：
+       你可以选择深灰色 (#334155) 让它像普通文本，
+       或者保留一种较深的绿色 (#166534) 来维持“终端”的感觉 
+    */
+    color: #334155; 
+    
+    /* 4. 调整内阴影，使其更柔和 */
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+}
+
+table { width: 100%; border-collapse: collapse; font-family: 'Roboto Mono', monospace; font-size: 0.85rem; }
+th {
+    position: sticky;       /* 开启粘性定位 */
+    top: 0;                 /* 吸顶距离为 0 */
+    z-index: 10;            /* 确保层级比表格内容高 */
+    
+    /* 背景色必须是实心颜色，不能是透明的，否则字会透过去。
+       这里用了一个深色 (#131722) 来模拟卡片背景，可以根据实际页面背景微调 */
+    background-color: #131722; 
+    
+    /* 为了保留原来的微蓝色调，可以使用 box-shadow 或 linear-gradient 叠加 */
+    background-image: linear-gradient(rgba(0, 242, 255, 0.05), rgba(0, 242, 255, 0.05));
+
+    color: var(--accent-cyan);
+    padding: 10px;
+    text-align: left;
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* --- 适配浅色模式：表格表头 --- */
+[data-theme="light"] th {
+    /* 1. 背景改为浅灰，匹配浅色模式整体风格 */
+    background-color: #f1f5f9; 
+    
+    /* 2. 去掉原本深色模式下的青色微光渐变，否则看起来会显脏 */
+    background-image: none;
+    
+    /* 3. 文字颜色改为深灰/灰蓝 */
+    color: #334155;
+    
+    /* 4. 边框颜色变浅 */
+    border-bottom: 2px solid #cbd5e1;
+}
+
+td { border-bottom: 1px solid var(--border-color); padding: 8px; color: var(--primary-text); }
+
+.tab-header { display: flex; border-bottom: 1px solid var(--border-color); margin-bottom: 15px; }
+.tab-btn {
+    padding: 8px 16px; cursor: pointer; background: transparent;
+    color: var(--secondary-text); border: none; border-bottom: 2px solid transparent;
+    font-family: 'Orbitron'; transition: all 0.3s;
+}
+.tab-btn:hover { color: var(--accent-cyan); }
+.tab-btn.active { color: var(--accent-cyan); border-bottom-color: var(--accent-cyan); text-shadow: 0 0 5px rgba(0,242,255,0.4); }
+.tab-content { display: none; }
+.tab-content.active { display: block; animation: fadeIn 0.3s ease; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 900px) { .data-grid { grid-template-columns: 1fr; } }
+
+#customXmlInput, 
+#jsonInput {
+    width: 100%;
+    box-sizing: border-box; /* 核心修复：将内边距和边框包含在宽度内，防止贴边或溢出 */
+    font-family: 'Roboto Mono', monospace; /* 统一字体风格 */
+    font-size: 0.85rem;
+    padding: 10px; /* 增加内部文字间距 */
+    background: rgba(0,0,0,0.2);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    color: var(--primary-text);
+}
+
+/* 适配浅色模式 */
+[data-theme="light"] #customXmlInput,
+[data-theme="light"] #jsonInput {
+    background: #f8fafc;
+    color: #334155;
+    border-color: #cbd5e1;
+}
+
+/* --- 隔行变色样式 --- */
+/* 定义一个半透明的浅白色背景，这样在深色/浅色模式下都能看清 */
+.row-highlight {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* 如果在浅色模式下，可能需要稍微深一点的颜色 */
+[data-theme="light"] .row-highlight {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* --- 下拉筛选框样式 --- */
+.data-select {
+    /* 1. 移除浏览器默认的丑陋边框和箭头 */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+
+    /* 2. 布局与尺寸 */
+    min-width: 180px;
+    padding: 8px 35px 8px 15px; /* 右侧留出空间给自定义箭头 */
+    border-radius: 4px;
+    
+    /* 3. 颜色与材质 */
+    background-color: rgba(19, 23, 34, 0.8); /* 深色半透明背景，适配现有风格 */
+    border: 1px solid var(--border-color);
+    color: var(--accent-cyan); /* 字体颜色使用青色高亮 */
+    font-family: 'Orbitron', 'Roboto Mono', monospace; /* 优先使用科技感字体 */
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    
+    /* 4. 自定义箭头图标 (使用 Base64 SVG 绘制一个青色的箭头) */
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300f2ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 14px;
+
+    /* 5. 交互动画 */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+/* 鼠标悬停效果 */
+.data-select:hover {
+    border-color: var(--accent-cyan);
+    background-color: rgba(19, 23, 34, 1);
+    box-shadow: 0 0 10px rgba(0, 242, 255, 0.15); /* 青色微光 */
+}
+
+/* 聚焦（点击）时的效果 */
+.data-select:focus {
+    outline: none;
+    border-color: var(--accent-cyan);
+    box-shadow: 0 0 15px rgba(0, 242, 255, 0.3);
+    /* 聚焦时让箭头翻转 (注意：纯CSS很难完美实现箭头翻转，通常保持高亮即可) */
+}
+
+/* --- 下拉列表选项 (Option) 样式 --- */
+/* 浏览器对 option 的样式支持有限，主要是背景色和字体颜色 */
+.data-select option {
+    background-color: #0a0f1e; /* 默认基底深色背景 */
+    color: var(--primary-text);
+    padding: 10px;
+    font-family: 'Roboto Mono', monospace;
+}
+
+/* 隔行变色样式：使用与表格 .row-highlight 相同的透明度逻辑
+*/
+.data-select option:nth-child(even) {
+    background-color: #141a2b; /* 使用稍亮的实色，比纯透明度在下拉框中渲染更稳定 */
+}
+
+/* 适配浅色模式 (Light Theme) */
+[data-theme="light"] .data-select {
+    background-color: #f1f5f9;
+    border-color: #cbd5e1;
+    color: #334155;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23334155' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+}
+
+/* 浅色模式下的 Option 样式 */
+[data-theme="light"] .data-select option {
+    background-color: #ffffff;
+    color: #334155;
+}
+
+/* 浅色模式下的隔行变色 */
+[data-theme="light"] .data-select option:nth-child(even) {
+    background-color: #f1f5f9; /* 浅灰色高亮 */
+}
+
+/* 原有的手机端适配（小于900px单列） */
+@media (max-width: 900px) { .data-grid { grid-template-columns: 1fr; } }
+
+/* 平板/窄屏适配（900px到1200px之间显示2列，避免3列太挤） */
+@media (min-width: 900px) and (max-width: 1200px) {
+    .data-grid { grid-template-columns: 1fr 1fr; }
+}
