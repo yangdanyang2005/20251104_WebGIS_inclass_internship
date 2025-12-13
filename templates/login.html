@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - GeoSmart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+<body>
+    
+    <div class="bg-slideshow">
+        {% if bg_list %}
+            {% for bg in bg_list %}
+            {% set bg_url = url_for('static', filename='assets/login_background/' + bg) %}
+            
+            <div class="slide-item {% if loop.first %}active{% endif %}" 
+                 style="background-image: url('{{ bg_url }}');">
+            </div>
+            {% endfor %}
+        {% else %}
+            {% set default_bg = url_for('static', filename='assets/login_background.jpg') %}
+            <div class="slide-item active" 
+                 style="background-image: url('{{ default_bg }}');">
+            </div>
+        {% endif %}
+    </div>
+
+    <div class="login-card">
+        <div class="logo-container">
+            <img src="{{ url_for('static', filename='assets/logo.png') }}" 
+                 alt="Logo" 
+                 class="logo-img">
+            <div class="logo-text">
+                <span style="color:#00f2ff;">GEO</span>SMART<br>
+                <span class="logo-sub">SYSTEMS</span>
+            </div>
+        </div>
+
+        <h2>ACCESS CONTROL</h2>
+        
+        {% if error %}
+        <div class="error-msg">{{ error }}</div>
+        {% endif %}
+
+        <form method="post">
+            <div class="form-group">
+                <label>USERNAME / 账号</label>
+                <input type="text" name="username" required placeholder="输入用户名……">
+            </div>
+            <div class="form-group">
+                <label>PASSWORD / 密码</label>
+                <div class="password-wrapper">
+                    <input type="password" name="password" id="passwordInput" required placeholder="输入密码……">
+                    <button type="button" class="toggle-password" onclick="togglePasswordVisibility()">
+                        <svg id="eyeIcon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3l18 18" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <button type="submit" class="btn">LOGIN 登录</button>
+        </form>
+    </div>
+    <script src="{{ url_for('static', filename='js/login.js') }}"></script>
+</body>
+</html>

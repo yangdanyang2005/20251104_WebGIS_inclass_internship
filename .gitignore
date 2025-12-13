@@ -1,0 +1,6 @@
+.env
+报告.lnk
+代码.txt
+获取代码.py
+__pycache__/
+*.pyc

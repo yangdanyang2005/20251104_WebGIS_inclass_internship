@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}GeoSmart Platform{% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto+Mono:wght@400;500&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+    {% block head_extra %}{% endblock %}
+</head>
+<body class="loading">
+    <aside class="sidebar">
+        <div class="logo-area">
+            <img src="{{ url_for('static', filename='assets/logo.png') }}" 
+                alt="Logo" 
+                class="logo-img" 
+                style="height: 60px; margin-right: 15px;">
+        <h1 style="font-family:'Orbitron'; font-size:1.5rem; margin:0; color:var(--highlight-text); text-align:left; line-height: 1.2;">
+            <span style="color:var(--accent-cyan);">GEO</span>SMART<br>
+            <span style="font-size:0.8rem; letter-spacing:3px; color:var(--secondary-text);">SYSTEMS</span>
+        </h1>
+        </div>
+        <nav class="nav-menu">
+            <a href="{{ url_for('main.index') }}" class="nav-item {% if request.path == '/' %}active{% endif %}">DASHBOARD 首页</a>
+            <a href="{{ url_for('main.page_order') }}" class="nav-item {% if request.path == '/order' %}active{% endif %}">ORDER 订购</a>
+            <a href="{{ url_for('main.page_visual') }}" class="nav-item {% if request.path == '/visual' %}active{% endif %}">VISUAL 分析</a>
+            <a href="{{ url_for('main.page_data') }}" class="nav-item {% if request.path == '/data' %}active{% endif %}">DATA 数据</a>
+        </nav>
+        <div class="copyright">
+            SYS.VER 1.0.0 PRO<br>
+            &copy; 2025 杨丹阳<br>
+            <a href="mailto:yangdanyang2005@qq.com" style="color: inherit; text-decoration: none; display:block; margin-top:2px;">yangdanyang2005@qq.com</a>
+            <a href="https://yangdanyang2005.github.io" target="_blank" style="color: inherit; text-decoration: none; display:block; margin-top:2px;">yangdanyang2005.github.io</a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="top-header">
+            <div class="page-title">{{ page_title }}</div>
+            <div class="header-controls">
+                <button class="theme-toggle" id="themeBtn" title="切换显示模式">
+                    <span id="themeIcon">☀️</span>
+                </button>
+                {% if session.username %}
+                <div class="user-info">
+                    <span>OPERATOR: {{ session.username }}</span>
+                    <a href="{{ url_for('auth.logout') }}" style="color: inherit; margin-left:10px; font-weight:bold;">[LOGOUT]</a>
+                </div>
+                {% else %}
+                <a href="{{ url_for('auth.login') }}" class="btn ghost" style="padding: 5px 15px;">LOGIN</a>
+                {% endif %}
+            </div>
+        </header>
+        <div class="content-body">
+            {% block content %}{% endblock %}
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/theme.js') }}"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

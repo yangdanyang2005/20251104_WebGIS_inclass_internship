@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<div class="hero-banner">
+    <img src="{{ url_for('static', filename='assets/homepage.png') }}" alt="GeoSmart Dashboard" class="hero-img">
+    <div class="hero-overlay">
+        <h1 class="hero-title">GEOSMART 地理信息智能平台</h1>
+        <p class="hero-subtitle">
+            WebGIS 开发 · 空间数据服务 · 动态可视化 · 一站式解决方案
+        </p>
+    </div>
+</div>
+
+<div class="features-grid">
+    <a href="{{ url_for('main.page_order') }}" style="text-decoration:none; color:inherit;">
+        <div class="feature-item">
+            <span class="feature-icon">🛒</span>
+            <h3>数据订购系统</h3>
+            <p style="color:var(--secondary-text);">基于 Leaflet 的矢量交互选区与动态购物车结算模型。</p>
+        </div>
+    </a>
+    
+    <a href="{{ url_for('main.page_visual') }}" style="text-decoration:none; color:inherit;">
+        <div class="feature-item">
+            <span class="feature-icon">📊</span>
+            <h3>空间可视化</h3>
+            <p style="color:var(--secondary-text);">融合百度地图 API 与 HTML5 Canvas 的高性能专题图渲染。</p>
+        </div>
+    </a>
+
+    <a href="{{ url_for('main.page_data') }}" style="text-decoration:none; color:inherit;">
+        <div class="feature-item">
+            <span class="feature-icon">💾</span>
+            <h3>数据处理中心</h3>
+            <p style="color:var(--secondary-text);">支持 XML/JSON/TXT 多源异构数据解析与数据库双向同步。</p>
+        </div>
+    </a>
+</div>
+{% endblock %}
